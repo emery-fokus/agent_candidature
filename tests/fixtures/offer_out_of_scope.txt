@@ -1,0 +1,14 @@
+Subject: Nouvelle offre : Développeur Java Senior - Lyon
+From: Indeed <alert@indeed.com>
+
+Une offre correspondant à vos critères vient d'être publiée :
+
+Développeur Java Senior (H/F)
+Entreprise : SoftCorp Lyon
+Lieu : Lyon, Auvergne-Rhône-Alpes
+Expérience requise : 5 ans minimum
+
+Rejoignez notre équipe pour développer des applications bancaires critiques
+en Java/Spring Boot.
+
+Voir l'offre : https://fr.indeed.com/viewjob?jk=abcdef123456
